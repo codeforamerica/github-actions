@@ -84,6 +84,7 @@ jobs:
         with:
           config: ${{ inputs.config }}
           configs-path: ${{ inputs.configs-path }}
+          cache-key: ${{ inputs.environment }}
       - name: Apply changes
         working-directory: ${{ inputs.configs-path }}/${{ inputs.config }}
         env:
